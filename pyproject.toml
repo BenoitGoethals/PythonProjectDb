@@ -1,0 +1,11 @@
+[project]
+name = "pythonprojectdb"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.14"
+dependencies = [
+    "asyncpg>=0.29",
+    "aiofiles>=23.0",
+    "watchdog>=4.0",
+    "python-dotenv>=1.0",
+]
